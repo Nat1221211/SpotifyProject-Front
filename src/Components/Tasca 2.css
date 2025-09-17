@@ -1,0 +1,1616 @@
+body{
+margin: 0;
+}
+
+@font-face
+{
+    font-family: spotify-bold;
+    src:url(./Fonts/Spotify-Font/Gotham-Bold.otf);
+}
+
+@font-face
+{
+    font-family: spotify-Normal;
+    src:url(./Fonts/Spotify-Font/GothamMedium.ttf);
+}
+
+@font-face
+{
+    font-family: spotify-thin;
+    src:url(./Fonts/Spotify-Font/Gotham-Thin.otf);
+}
+
+@font-face
+{
+    font-family: spotify-Book;
+    src:url(./Fonts/Spotify-Font/GothamBook.ttf);
+}
+
+@font-face
+{
+    font-family: spotify-Light;
+    src:url(./Fonts/Spotify-Font/GothamLight.ttf);
+}
+
+.pagina
+{
+background-color: #000000;
+height: calc(100vh - 16px);
+padding: 8px;
+font-family: sans-serif;
+}
+
+.menusuperior
+{
+    display:flex;
+    flex-direction: row;
+    width: calc(100% - 16px);
+    height: 48px;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    color: white;
+}
+
+.logo
+{
+    display:flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    height: 48px;
+    width: 400px;
+}
+
+.left
+{
+    width: 72px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imatgelogo
+{
+fill: white;
+}
+
+.center
+{
+    display: flex;
+    flex-direction: row;
+    width: 50%;
+    min-width: 350px;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.home
+{
+    border-radius: 50%;
+    background-color: #1f1f1f;
+    height: 48px;
+    width: 48px;
+    margin-left: 8px;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+    border: 0px;
+    transform: scale(1.0);
+}
+
+.home:hover
+{
+    transform: scale(1.05);
+    .homeimage
+    {
+        fill: white;
+    }
+}
+
+.homeimage
+{
+    width: 25px;
+    height: 25px;
+    fill: rgb(179, 179, 179);
+}
+
+
+
+.Searchbar
+{
+    display: flex;
+    flex-direction: row;
+    width: 490px;
+    justify-content: space-between; 
+    align-items: center;
+    background-color: #1f1f1f;
+    border-top-left-radius: 45px;
+    border-top-right-radius: 45px;
+    border-bottom-left-radius: 45px;
+    border-bottom-right-radius: 45px;
+    height: 48px;
+}
+
+.Searchbar:hover
+{
+    background-color: #2a2a2a;
+    border: 1px solid #3a3a3a;
+    margin-left: -2px;
+    .lupa
+    {
+        fill: white;
+    }
+}
+
+.lupa
+{
+    padding: 0px 12px;
+    height: 48px;
+    width: 24px;
+    fill: #b3b3b3;
+}
+
+.textbuscador
+{
+    color: #b3b3b3;
+    padding: 8px 64px 8px 0px;
+    font-size: 16px;
+    font-family: spotify-book;
+}
+
+.search
+{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    justify-content: left;
+    align-items: center;
+}
+
+.explorardiv
+{
+    padding: 0px 16px 0px 12px;
+    height: 24px;
+    width: 24px;
+    border-left: #b3b3b3 1px solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.explorar
+{
+    height: 26px;
+    width: 26px;
+    fill: white;
+}
+
+.explorar:hover
+{
+    scale: 1.05;
+    fill: white;
+}
+
+.right
+{
+    width: 21.5%;
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    height: 100%;
+    align-items: center;
+}
+
+.register
+{
+    border-radius: 45px;
+    height: 48px;
+    width: auto;
+    padding:8px 32px 8px 8px;
+    background-color: rgb(0, 0, 0);
+    color: #b3b3b3;
+    border: 0px;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.noref {
+    text-decoration: none;
+    color: inherit;
+}
+
+.register:hover
+{
+    color: white;
+    font-size: 17px;
+    padding:4px 30px 6px 6px;
+}
+
+.login
+{
+    border-radius: 45px;
+    height: 48px;
+    width: 159px;
+    padding: 8px 25px;
+    align-content: center;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    font-size: 15.5px;
+    text-decoration: none;
+}
+
+.login:hover
+{
+    font-size: 17px;
+    border: white solid 4px;
+    padding: 6px 20px;
+}
+
+.menulateral
+{
+    position: absolute;
+    display: flex;
+    background-color: rgb(19, 19, 19);
+    color: white;
+    width: 420px;
+    height: calc(100% - 148px);
+    top: 64px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.box
+{
+    position: absolute;
+    display: flex;
+    background-color: rgb(19, 19, 19);
+    color: white;
+    width: calc(100% - 464px);
+    height: calc(100% - 190px);
+    top: 64px;
+    left: 436px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    font-family: spotify-bold;
+    font-size: 15px;
+    padding: 0px 10px;
+    padding-top: 42px;
+    flex-direction: column;
+    overflow-y:scroll;
+    overflow-x: hidden;
+    scrollbar-width: none;
+}
+
+.Explore
+{
+    padding-left: 12px;
+    margin-bottom: 12px;
+}
+
+.apartats
+{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-left: 2px;
+}
+
+.baseapartats
+{
+    margin: 12.5px;
+    height: 224px;
+    width: 338px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    overflow: hidden;
+}
+
+.nomapartat
+{
+    font-family: spotify-Normal;
+    padding: 16px;
+    font-size: 24px;
+}
+
+.imgapartats
+{
+    width: 45%;
+    height: auto;
+    border-radius: 4px;
+    transform: rotate(25deg) translate(18%, -2%);
+    position: relative;
+    top: 70px;
+    left: 50px;
+
+}
+
+.verd {
+    background-color: rgb(20, 153, 20);
+}
+
+.rosaextrany {
+    background-color: palevioletred;
+}
+
+.rosafort {
+    background-color: rgb(175, 0, 161);
+}
+
+.blau {
+    background-color: rgb(71, 76, 219);
+}
+
+.turquesa {
+    background-color: rgb(0, 208, 184);
+}
+
+.violeta {
+    background-color: rgb(151, 31, 137);
+}
+
+.grisclar {
+    background-color: rgb(174, 174, 174);
+}
+
+.vermell {
+    background-color: rgb(249, 42, 42);
+}
+
+.menulateral
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:space-between;
+}
+
+.biblioteca
+{
+    display: flex;
+    flex-direction: column;
+    height: 53px;
+    width: calc(100% - 32px);
+    padding: 0px 16px;
+    padding-top: 12px;
+}
+
+.titolmenulateral
+{
+    display: flex;
+    flex-direction: row;
+    height: 40px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.buttonbiblioteca
+{
+    background-color: rgb(19, 19, 19);
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    width: fit-content;
+    height: 100%;
+    border: 0px;
+    padding: 4px 8px;
+}
+
+.buttonbiblioteca:hover
+{
+    .bibliotecalogo
+    {
+        fill: white;
+    }
+    .textbiblioteca
+    {
+        color: white;
+    }
+}
+
+.bibliotecalogo
+{
+    fill: rgb(185, 185, 185);
+    width: 24px;
+    height: 24px;
+    margin-right: 12px;
+}
+
+.textbiblioteca
+{
+    color: rgb(185, 185, 185);
+    font-family: spotify-Normal;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.plus
+{
+    fill: rgb(185, 185, 185);
+    width: 16px;
+    height: 16px;
+    padding: 8px;
+    border-radius: 50px;
+}
+
+.plus:hover
+{
+    background-color: #2a2a2a;
+    fill: #b3b3b3;
+}
+
+.bodymenulateral
+{
+    display: flex;
+    flex-direction: column;
+    height: calc(100% - 316px);
+    width: calc(100% - 16px);
+    padding: 0px 8px 8px;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.seccions
+{
+    background-color: rgb(31, 31, 31);
+    width: calc(100% - 40px);
+    height: 102px;
+    border-radius: 8px;
+    margin: 8px 0px;
+    padding: 16px 20px;
+    margin-bottom: 17px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.secciotext
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    height: 50%;
+}
+
+.secciontitol
+{
+    display: flex;
+    flex-direction: column;
+    margin: 0px;
+    font-size: 15px;
+    font-family: spotify-bold;
+    padding-top: 4px;
+}
+
+.secciotextnormal
+{
+    display: flex;
+    flex-direction: column;
+    margin: 0px;
+    font-size: 13px;
+    font-family: spotify-normal;
+    padding-bottom: 4px;
+}
+
+.botoseccio
+{
+    border-radius: 45px;
+    border: 0px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-family: spotify-bold;
+}
+
+.botoseccio:hover
+{
+    font-size: 14.5px;
+    border: white solid 4px;
+    padding: 4px 10px;
+}
+
+.footermenulateral
+{
+    display: flex;
+    flex-direction: column;
+    height: 240px;
+    width: calc(100% - 48px);
+}
+
+.paginesreferencia
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: left;
+    margin: 32px 0px;
+    padding-top: 4px;
+}
+
+.agrupaciopgreferencia
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: left;
+    flex-wrap: wrap;
+}
+
+.referencia
+{
+    margin: 0px 16px 0px 0px;
+}
+
+.Cookies
+{
+    padding-top: 6px;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    width:fit-content;
+}
+
+.Cookies:hover
+{
+    text-decoration: underline;
+}
+
+.idioma
+{
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+.botoidioma
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    border: 1px solid rgb(124, 124, 124);
+    background-color: rgba(0, 0, 0, 0);
+    color: white;
+    border-radius: 45px;
+    height:fit-content;
+    padding: 6px;
+    font-size: 14px;
+}
+
+.svgidiomes
+{
+    height: 16px;
+    width: 16px;
+    fill: white;
+    padding-left: 6px;
+}
+
+.textbotoidiomes
+{
+    margin: 0px;
+    font-family: spotify-bold;
+    padding: 0px 8px;
+}
+
+.botoidioma:hover
+{
+    border: 1.5px solid white;
+    scale: 1.04;
+}
+
+.botoreferencia
+{
+    padding: 8px 0px;
+    border: 0px;
+    background-color: rgb(19, 19, 19);
+    color: #b3b3b3;
+    font-size: 11px;
+}
+
+.bannerspotify
+{
+    display: flex;
+    flex-direction: row;
+    width: calc(100% - 56px);
+    height: 48px;
+    padding: 11px 24px 7px 15px;
+    background-image: linear-gradient(90deg, rgb(175, 40, 150), #509bf5);
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    color: white; 
+    top: calc(100% - 78px);
+}
+
+.textbannerspotify
+{
+    display: flex;
+    flex-direction: column;
+    height: 48px;
+    width: 80%;
+    align-items: flex-start;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.bannertexttitol
+{
+    font-family: spotify-bold;
+    margin: 0px;
+    font-size: 14px;
+}
+
+.bannertextnormal
+{
+    font-family: spotify-book;
+    margin: 0px;
+    padding: 5px 0px;
+}
+
+.freeregisterbanner
+{
+    border-radius: 45px;
+    background-color: white;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-family: spotify-bold;
+    border: 0px;
+}
+
+.freeregisterbanner:hover
+{
+    scale: 1.05;
+}
+
+.boxfooter1
+{
+    padding: 0px 0px 40px;
+    width: 100%;
+    height: 397px;
+    margin-left: -10px;
+    position: relative;
+    margin-top: 24px;
+}
+
+.boxfooter2
+{
+    padding: 8px 32px 40px 32px;
+    width: calc(100% - 64px);
+    height: 357px;
+    margin-right: -10px;
+}
+
+.infofooterbox
+{
+    margin: 32px 0px 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    justify-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 24px;
+}
+
+.llistesinfo
+{
+    display: flex;
+    flex-direction: row;
+    width: calc(100% - 152px);
+}
+
+.redssocials
+{
+    display: flex;
+    flex-direction: row;
+    width: 152px;
+    justify-content: space-between;
+}
+
+.divllistesinfo
+{
+    margin: 0px 24px 32px 0px;
+    width: 20.5%;
+    height: 202px;
+}
+
+.unordlist
+{
+    color: white;
+    list-style: none;
+    padding-left: 0px;
+    font-size: 16px;
+}
+
+.listinfotitle
+{
+    margin: 0px;
+}
+
+li
+{
+    margin: 12px 0px;
+    font-style: normal;
+    text-decoration: none;
+}
+
+.listinfoapart
+{
+    color: #b3b3b3;
+    text-decoration: none;
+    font-family: spotify-Book;
+}
+
+.listinfoapart:hover
+{
+    color: #ffffff;
+    text-decoration: underline;
+    font-family: spotify-Book;
+}
+
+.reds
+{
+    height: 40px;
+    width: 40px;
+    background-color: #292929;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reds:hover
+{
+    background-color: #525252;
+}
+
+.svg
+{
+    height: 16px;
+    width: 16px;
+    fill: white;
+}
+
+.divfootertext
+{
+    padding: 16px 0px 0px;
+}
+
+.footertext
+{
+    font-family: spotify-Book;
+    font-size: 14px;
+    color: #b3b3b3;
+    margin: 0px;
+}
+
+.menureproductor
+{
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    align-items: center;
+    width: calc(100% - 16px);
+    height: 72px;
+    position: absolute;
+    top: calc(100% - 78px);
+}
+
+.reproductor
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;   
+}
+
+.buttonsreproductor
+{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    height: 32px;
+    margin-bottom: 8px;
+    width: 100%;
+}
+
+.botonsesquerra
+{
+    height: 100%;
+    justify-content: right;
+    align-items: center;
+    width: 46%;
+    display: flex;
+}
+
+.botocentral
+{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(179, 179, 179);
+    width: 32px;
+    border-radius: 50px;
+    border: 0px;
+}
+
+.pausar-iniciar
+{
+    width: 16px;
+    height: 16px;
+}
+
+.botonsdreta
+{
+    height: 100%;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    width: 46%;
+}
+
+.boto
+{
+    height: 16px;
+    width: 16px;
+    padding: 8px;
+    fill: rgb(179, 179, 179);
+}
+
+.botollunya
+{
+    margin: 0px 7px;
+}
+
+.barrareproductor
+{
+    height: 17px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.simboltemps
+{
+    font-size: 12px;
+    width: 40px;
+    height: 17px;
+    display: flex;
+    align-items: center;
+    color: #b3b3b3
+}
+
+.left
+{
+    justify-content: left;
+}
+
+.right
+{
+    justify-content: right;
+}
+
+.barracentral
+{
+    background-color: rgb(179, 179, 179);
+    width: 84%;
+    height: 4px;
+}
+
+.canviarpagina
+{
+    text-decoration: none;
+    color: black;
+}
+
+.simbolscostat
+{
+    width: 30%;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    align-items: center;
+}
+
+.buton
+{
+    height: 32px;
+    width: 32px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    border: 0px;
+}
+
+.boton
+{
+    height: 16px;
+    width: 16px;
+    fill: rgb(179, 179, 179);
+}
+
+.volumreproductor
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    padding-right: 8px;
+}
+
+.botovolum
+{
+    height: 16px;
+    width: 16px;
+    fill: rgb(179, 179, 179);
+}
+
+.barravolum
+{
+    width: 93px;
+    height: 4px;
+    background-color: white;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    align-items: center;
+}
+
+.bolavolum
+{
+    background-color: transparent;
+    width: 12px;
+    height: 12px;
+    border-radius: 50px;
+}
+
+.boton:hover
+{
+    fill: white;
+}
+
+.volumreproductor:hover
+{
+    .botovolum
+    {
+        fill: white
+    }
+
+    .barravolum
+    {
+        background-color: rgb(79, 212, 18);
+    }
+
+    .bolavolum
+    {
+        background-color: white;
+    }
+}
+
+.precenter
+{
+    width: 100%;
+    height: 48px;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.right2
+{
+    width: 28%;
+}
+
+.descobrirpremium
+{
+    border-radius: 45px;
+    height: 36px;
+    width: auto;
+    padding: 4px 16px;
+    align-content: center;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    font-size: 14px;
+    transform: scale(1.0);
+}
+
+.descobrirpremium:hover
+{
+    transform: scale(1.05);
+}
+
+.apartatinstallarapp
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    font-size: 13.5px;
+    height: 32px;
+    width: auto;
+    padding: 4px 16px 4px 12px;
+    font-weight: bold;
+    margin-right: 7px;
+    transform: scale(1.0);
+}
+
+.apartatinstallarapp:hover
+{
+    transform: scale(1.05);
+}
+
+.svgdescarregarapp
+{
+    height: 16px;
+    width: 16px;
+    fill: white;
+    margin: 0px 6px;
+}
+
+.divcampana
+{
+    display: flex;
+    flex-direction: row;
+    height: 32px;
+    width: 32px;
+    margin: 0px 8px;
+    justify-content: center;
+    align-items: center;
+    transform: scale(1.0);
+}
+
+.divcampana:hover
+{
+    transform: scale(1.05);
+    .svgcampana
+    {
+        fill: white;
+    }
+}
+
+.campana
+{
+    border: none;
+    background-color: transparent;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.svgcampana
+{
+    fill: #b3b3b3;
+    height: 16px;
+    width: 16px;
+}
+
+.botologousuari
+{
+    background-color: #F573A0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    height: 32px;
+    width: 32px;
+    border: none;
+    font-family: spotify-book;
+    font-weight: bolder;
+}
+
+.logousuari
+{
+    border-radius: 50px;
+    height: 32px;
+    width: 32px;
+    background-color: palevioletred;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #000000;
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.left2
+{
+    margin-left: 20px;
+}
+
+.simbolsbiblioteca
+{
+    width: 72px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bodymenulateral2
+{
+    display: flex;
+    flex-direction: column;
+    height: calc(100% - 64px);
+    width: calc(100% - 16px);
+    padding: 0px 8px 8px;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.tipus
+{
+    display: flex;
+    flex-direction: row;
+    margin: 8px 16px;
+    width: calc(100% - 16px);
+    height: fit-content;
+}
+
+.spanlistas
+{
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff1a;
+    height: 24px;
+    padding: 4px 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.divbusquedaordenar
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: calc(100% - 12px);
+    height: 32px;
+    padding: 2px 4px 0px 8px;
+    margin-bottom: 8px;
+}
+
+.ordenar
+{
+    border: none;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4px 12px 4px 16px;
+    height: 32px;
+    width: fit-content;
+    color: #b3b3b3;
+    font-family: spotify-Normal;
+}
+
+.svgordenar
+{
+    fill: #b3b3b3;
+    height: 16px;
+    width: 16px;
+    margin-left: 4px;
+}
+
+.llistes
+{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    scroll-behavior: auto;
+}
+
+.apartatllistes
+{
+        display: flex;
+        flex-direction: row;
+        width: calc(100% - 16px);
+        height: 48px;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        border-radius: 8px;
+        padding: 8px;
+}
+
+.botoimgllista
+{
+    height: 48px;
+    width: 48px;
+    border-radius: 4px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(./Imatges/liked-songs-300.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: relative;
+}
+
+.capaopacity
+{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: #000000;
+    opacity: 0;
+}
+
+.svgplay
+{
+    fill: transparent;
+    height: 24px;
+    width: 24px;
+    position: absolute;
+}
+
+.apartatllistes:hover
+{
+    background-color:#ffffff1a;
+    .capaopacity
+    {
+        opacity: 0.4;
+    } 
+    .svgplay
+    {
+        fill: white;
+    }
+}
+
+.textapartatllista
+{
+    height: 48px;
+    width: calc(100% - 60px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.titolllista
+{
+    font-size: 16px;
+}
+
+.textllista
+{
+    font-size: 14px;
+    color: #b3b3b3;
+}
+
+.svgpin
+{
+    fill: #1ed760;
+    width: 12px;
+    height: 12px;
+    margin-right: 8px;
+}
+
+.divtipuscantllista
+{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+}
+
+.divtitolllista
+{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+}
+
+.tancarsessiobutton
+{
+    background-color: rgb(19, 19, 19);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    height: 48px;
+    width: 48px;
+    border: none;
+    text-decoration: none;
+    margin-left: 8px;
+    transform: scale(1.0);
+}
+
+.tancarsessiobutton:hover
+{
+    transform: scale(1.05);
+}
+
+.explorar_home
+{
+    fill: rgb(179, 179, 179);
+}
+
+.home2
+{
+    fill: white;
+}
+
+.canviaraexplorar
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 490px;
+    text-decoration: none;
+}
+
+.box2
+{
+    padding-top: 0px;
+    height: calc(100% - 148px);
+    overflow-y: scroll;
+    scrollbar-width: none;
+    overflow-x: hidden;
+}
+
+.tipusinteres
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    height: 64px;
+    width: calc(100% - 485px);
+    padding-top: 8px;
+    padding: 0px 14px;
+    position: fixed;
+    z-index: 2;
+    background-color: rgb(19, 19, 19);
+}
+
+.tipusinteresapartatsel
+{
+    display: flex;
+    background-color: white;
+    padding: 4px 14px;
+    color: black;
+    font-size: 12px;
+    height: 36px;
+    border-radius: 50px;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 5px;
+    font-family: spotify-Book;
+}
+
+.tipusinteresapartat
+{
+    display: flex;
+    background-color: #FFFFFF1A;
+    padding: 4px 14px;
+    color: white;
+    font-size: 12px;
+    height: 36px;
+    border-radius: 50px;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 5px;
+    border: none;
+    font-family: spotify-Book;
+}
+
+.caixainterior
+{
+    width: 100%;
+    position: relative;
+    top: 64px;
+    display: flex;
+    height: max-content;
+    flex-direction: column;
+    z-index: 1;
+    gap: 24px;
+    margin-top: 10px;
+}
+
+.apartat1
+{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+}
+
+.titolapartat
+{
+    font-size: 24px;
+    color: white;
+    padding: 7px 14px;
+    justify-content: space-between;
+    align-items: end;
+    display: flex;
+    flex-direction: row;
+    width: calc(100% -28px);
+}
+
+.nomapartat
+{
+    margin: 0px;
+}
+
+.nomapartat:hover
+{
+    text-decoration: underline;
+}
+
+.mostrartodos
+{
+    font-size: 13px;
+    margin: 2px 8px 0px 0px;
+}
+
+.mostrartodos:hover
+{
+    text-decoration: underline;
+}
+
+.caixesapartat
+{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    padding-left: -14px;
+}
+
+.cosesapartats
+{
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    height: auto;
+    width: calc((100% - 24px) / 6);
+}
+
+.imgblocapartat
+{
+    height: 216px;
+    background-image: url(./Imatges/coldplaylogo.jfif);
+    background-size: cover;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.textblocapartat
+{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    font-weight: normal;
+    font-size: 13px;
+    padding-top: 8px;
+    color: #b3b3b3;
+    font-family: spotify-Normal;
+}
+
+.botoreproduirapartat
+{
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    border-radius: 50px;
+    height: 48px;
+    width: 48px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-right: 2px;
+    background-color: transparent;
+}
+
+.imgblocapartat:hover
+{
+    .botoreproduirapartat
+    {
+        background-color: #1ed760;
+    }
+    .simbolreproduir
+    {
+        fill:#000000;
+    }
+}
+
+.simbolreproduir
+{
+    fill: transparent;
+    height: 24px;
+    width: 24px;
+}
+
+.bloc2
+{
+    background-image: none;
+}
+
+.divfootertext2
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.divfootertexthome
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.footerhomelinks
+{
+    color: #b3b3b3;
+    font-size: 14px;
+    font-family: spotify-Book;
+    margin-right: 16px;
+}
+
+.footerhomelinks:hover
+{
+    color: white;
+    font-size: 14px;
+}
+
+.confcookieshover:hover
+{
+    text-decoration: underline;
+}
